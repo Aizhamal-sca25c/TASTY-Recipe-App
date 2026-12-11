@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TASTY - discover delicious recipes from around the world.">
+    <title>TASTY | Discover recipes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="@dyslexicisaiah.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html">TASTY<span>.</span></a>
+
+        <nav class="main-nav">
+            <a href="index.html" data-i18n="home">Home</a>
+            <a href="#categories" data-i18n="categories">Categories</a>
+            <button class="favorites-nav" id="favoritesBtn">♥ <span data-i18n="favorites">Favorites</span></button>
+        </nav>
+
+        <div class="language-switch">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="ru">RU</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow" data-i18n="eyebrow">YOUR DAILY DOSE OF INSPIRATION</p>
+                <h1 data-i18n="heroTitle">Discover recipes.<br>Love every bite.</h1>
+                <p class="hero-description" data-i18n="heroDescription">
+                    Find something delicious to cook today. Explore simple recipes and discover new flavors.
+                </p>
+
+                <form class="search-form" id="searchForm">
+                    <span class="search-icon">⌕</span>
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search in English or Russian"
+                        data-i18n-placeholder="searchPlaceholder"
+                        autocomplete="off"
+                        required
+                    >
+                    <button type="submit" class="primary-btn" data-i18n="search">Search</button>
+                </form>
+
+                <button class="surprise-btn" id="randomBtn">
+                    ✨ <span data-i18n="surprise">Surprise me with a random recipe</span>
+                </button>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1400&q=85"
+                    alt="Fresh healthy food on a table"
+                >
+                <div class="image-caption">
+                    <span data-i18n="imageCaption">GOOD FOOD. GOOD MOOD.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories-section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow" data-i18n="explore">EXPLORE</p>
+                    <h2 data-i18n="categoriesTitle">Find your favorite</h2>
+                </div>
+                <p class="section-note" data-i18n="categoriesNote">A little inspiration for your next meal.</p>
+            </div>
+            <div class="category-list" id="categoryList">
+                <p class="loading-text" data-i18n="loading">Loading...</p>
+            </div>
+        </section>
+
+        <section class="recipes-section" id="recipes">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow" id="resultsEyebrow">FRESH IDEAS</p>
+                    <h2 id="resultsTitle" data-i18n="popularTitle">Popular recipes</h2>
+                </div>
+                <span class="recipe-count" id="recipeCount"></span>
+            </div>
+
+            <div class="recipe-grid" id="recipeGrid">
+                <p class="loading-text" data-i18n="loadingRecipes">Finding something delicious...</p>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <p class="eyebrow" data-i18n="newsletterEyebrow">A LITTLE FOOD INSPIRATION</p>
+            <h2 data-i18n="newsletterTitle">Make every meal special.</h2>
+            <p data-i18n="newsletterText">Discover recipes, try new flavors and enjoy the process.</p>
+            <a href="#recipes" class="newsletter-link" data-i18n="exploreRecipes">Explore recipes ↗</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="logo" href="index.html">TASTY<span>.</span></a>
+        <p data-i18n="footerText">Made for people who love good food.</p>
+        <span>© 2026 TASTY</span>
+    </footer>
+</body>
+</html>
+
+
